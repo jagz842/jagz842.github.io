@@ -42,10 +42,7 @@ function App() {
       {showBanner && (
         <div className="bg-gradient-to-r from-primary-600 to-secondary-600 text-white py-2 px-4 text-center relative">
           <p className="text-sm">
-            Looking for DevOps & Cloud expertise? Contact me at{' '}
-            <a href="mailto:jahangir80842@gmail.com" className="underline font-medium">
-              jahangir80842@gmail.com
-            </a>
+            Looking for DevOps & Cloud expertise? Reach out via the contact form below.
           </p>
           <button 
             onClick={() => setShowBanner(false)} 

@@ -1,6 +1,6 @@
-# Jahangir - Portfolio Website
+# jagz - Portfolio Website
 
-A modern, responsive portfolio website for Jahangir, a DevOps Engineer & Cloud Solutions Architect. Built with React, TypeScript, Vite, and Tailwind CSS.
+A modern, responsive portfolio website for jagz, a DevOps Engineer & Cloud Solutions Architect. Built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Features
 

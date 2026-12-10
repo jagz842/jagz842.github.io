@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-scroll';
-import { Download, MessageSquare } from 'lucide-react';
+import { MessageSquare } from 'lucide-react';
 import TerminalEffect from '../ui/TerminalEffect';
 
 const Hero: React.FC = () => {
@@ -39,7 +39,7 @@ const Hero: React.FC = () => {
               Hello, I'm
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
-              Jahangir
+              jagz
             </h1>
             <h2 className="text-2xl md:text-3xl text-slate-300 font-medium mb-6">
               DevOps Engineer & <span className="gradient-text">Cloud Specialist</span>
@@ -61,14 +61,6 @@ const Hero: React.FC = () => {
                 <MessageSquare size={18} />
                 Get in Touch
               </Link>
-              <a 
-                href="/resume.pdf"
-                className="flex items-center gap-2 px-7 py-3 font-medium text-white bg-slate-700 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-slate-800 active:scale-105 transition"
-                download="Jahangir-Resume.pdf"
-              >
-                <Download size={18} />
-                Download Resume
-              </a>
             </div>
           </motion.div>
           

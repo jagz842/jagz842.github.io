@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-scroll';
-import { Menu, X, Server, Download } from 'lucide-react';
+import { Menu, X, Server } from 'lucide-react';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -47,7 +47,7 @@ const Navbar: React.FC = () => {
           className="flex items-center gap-2 cursor-pointer"
         >
           <Server className="text-primary-500" size={24} />
-          <span className="font-bold text-xl">Jahangir</span>
+          <span className="font-bold text-xl">jagz</span>
         </Link>
 
         {/* Desktop Menu */}
@@ -66,17 +66,6 @@ const Navbar: React.FC = () => {
               {link.name}
             </Link>
           ))}
-          <a 
-            href="/resume.pdf" 
-            className="btn-primary flex items-center gap-2"
-            download="Jahangir-Resume.pdf"
-            onClick={(e) => {
-              // Remove the preventDefault and alert, letting the natural download happen
-            }}
-          >
-            <Download size={18} />
-            Resume
-          </a>
         </div>
 
         {/* Mobile Menu Button */}
@@ -108,7 +97,7 @@ const Navbar: React.FC = () => {
                 onClick={closeMenu}
               >
                 <Server className="text-primary-500" size={24} />
-                <span className="font-bold text-xl">Jahangir</span>
+                <span className="font-bold text-xl">jagz</span>
               </Link>
             </div>
           </div>
@@ -130,17 +119,6 @@ const Navbar: React.FC = () => {
                   {link.name}
                 </Link>
               ))}
-              <div className="pt-6 border-t border-slate-800">
-                <a 
-                  href="/resume.pdf" 
-                  className="btn-primary inline-flex items-center gap-2"
-                  download="Jahangir-Resume.pdf"
-                  onClick={closeMenu}
-                >
-                  <Download size={18} />
-                  Resume
-                </a>
-              </div>
             </div>
           </div>
         </div>
