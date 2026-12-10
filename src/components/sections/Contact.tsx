@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import emailjs from '@emailjs/browser';
 import SectionTitle from '../ui/SectionTitle';
-import { Phone, Mail, MapPin, Github, Linkedin, Send } from 'lucide-react';
+import { MapPin, Github, Send } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const formRef = useRef<HTMLFormElement>(null);
@@ -93,7 +93,7 @@ const Contact: React.FC = () => {
             subject: formData.subject || `New message from ${formData.from_name}`,
             message: formData.message,
             reply_to: formData.from_email,
-            to_name: 'Jahangir'  // Updated recipient name
+            to_name: 'jagz'
           },
           'rfvOvo36rN7dcTIzj'
         );
@@ -125,28 +125,10 @@ const Contact: React.FC = () => {
 
   const contactInfo = [
     {
-      icon: <Phone size={20} />,
-      title: 'Phone',
-      value: '(+92) 323-8878681',
-      link: 'tel:+923238878681',
-    },
-    {
-      icon: <Mail size={20} />,
-      title: 'Email',
-      value: 'jahangir80842@gmail.com',
-      link: 'mailto:jahangir80842@gmail.com',
-    },
-    {
       icon: <Github size={20} />,
       title: 'GitHub',
       value: 'github.com/jagz842',
       link: 'https://github.com/jagz842',
-    },
-    {
-      icon: <Linkedin size={20} />,
-      title: 'LinkedIn',
-      value: 'linkedin.com/in/jahangir-a-45886428a',
-      link: 'https://linkedin.com/in/jahangir-a-45886428a',
     },
     {
       icon: <MapPin size={20} />,
